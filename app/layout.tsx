@@ -13,7 +13,7 @@ const SITE_URL = "https://www.aeriediscounts.com"
 const SITE_NAME = "Aerie Discounts"
 const TITLE = "The Aerie Discounts They Don't Advertise"
 const DESCRIPTION =
-  "Discover how shoppers are unlocking hidden Aerie discounts this Christmas — on hoodies and sweaters, OFFLINE leggings, cozy holiday pajamas, and stocking stuffers. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
+  "Discover how shoppers are unlocking hidden Aerie discounts this Christmas — on hoodies and sweaters, OFFLINE leggings, cozy pajamas, and stocking stuffers. Complete 5+ deals in five simple steps and get your discount delivered straight to your inbox."
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     "Aerie sweaters",
     "OFFLINE by Aerie leggings",
     "Aerie Christmas deals",
-    "Aerie holiday sale",
+    "Aerie holiday savings",
     "Aerie pajamas",
     "Aerie Christmas gifts",
     "Aerie loungewear",

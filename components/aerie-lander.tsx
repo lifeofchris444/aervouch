@@ -60,16 +60,16 @@ const CATEGORIES = [
   },
   {
     t: "OFFLINE Leggings & Activewear",
-    d: "Real Me leggings, flare pants, and workout tops from OFFLINE by Aerie for holiday workouts and cozy errands.",
+    d: "Real Me leggings, flare pants, and workout tops from OFFLINE by Aerie for workouts and cozy errands all season long.",
     icon: LEGGINGS_ICON,
   },
   {
-    t: "Holiday Pajamas & Loungewear",
+    t: "Pajamas & Loungewear",
     d: "Matching plaid flannel PJ sets, plush robes, and cozy joggers for slow Christmas mornings.",
     icon: SWEATER_ICON,
   },
   {
-    t: "Christmas Gifts & Stocking Stuffers",
+    t: "Gifts & Stocking Stuffers",
     d: "Fuzzy socks, slippers, body care, and gift sets that make easy, thoughtful gifts for everyone on your list.",
     icon: STOCKING_ICON,
   },
@@ -282,7 +282,7 @@ export default function AerieRewardLander() {
           </h1>
           <p className="mt-6 text-lg md:text-xl max-w-xl mx-auto leading-relaxed text-pretty text-white/85">
             {
-              "Discover how shoppers are unlocking hidden Aerie discounts this Christmas — on hoodies and sweaters, OFFLINE leggings, cozy holiday pajamas, and stocking stuffers."
+              "Discover how shoppers are unlocking hidden Aerie discounts this Christmas — on hoodies and sweaters, OFFLINE leggings, cozy pajamas, and stocking stuffers."
             }
           </p>
           <div className="mt-9 flex items-center justify-center gap-x-5 gap-y-9 flex-wrap">
